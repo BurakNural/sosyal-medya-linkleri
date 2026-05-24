@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sosyal Medya Linkleri</title>
+    <style>
+        /* Genel Arkaplan ve Font Ayarları */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle, #1a1510 0%, #0a0806 100%);
+            color: #ffffff;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Kartları Hizalayan Ana Kutu */
+        .container {
+            width: 100%;
+            max-width: 650px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        /* Kart Tasarımı */
+        .card {
+            background: linear-gradient(135deg, #1c1610 0%, #110d0a 100%);
+            border: 1px solid #3a2e20;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #c9934e;
+        }
+
+        /* Profil Resmi Ayarı */
+        .card img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: 2px solid #c9934e;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        /* Başlık ve Yazılar */
+        .card h2 {
+            font-size: 22px;
+            margin: 10px 0 5px 0;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #a3978a;
+            margin: 0 0 20px 0;
+            letter-spacing: 0.5px;
+        }
+
+        /* Buton Tasarımı (Telegram İçin) */
+        .btn {
+            display: inline-block;
+            width: 80%;
+            max-width: 250px;
+            padding: 12px 20px;
+            background: transparent;
+            color: #c9934e;
+            border: 1px solid #c9934e;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c9934e;
+            color: #000000;
+            box-shadow: 0 0 15px rgba(201, 147, 78, 0.4);
+        }
+
+        /* WhatsApp Butonu İçin Özel Yeşil Renk */
+        .card .wa-btn {
+            color: #25d366;
+            border-color: #25d366;
+        }
+
+        .card .wa-btn:hover {
+            background: #25d366;
+            color: #ffffff;
+            box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+        }
+    </style>
+</head>
+<body>
+            <div class="container">
+        <div class="card">
+            <img src="lvl99.png" alt="Profil">
+            <h2>LVL99 ACCOUNT'S</h2>
+            <p>PUBG MOBILE HESAP KİRALAMA HİZMETİ</p>
+            <a href="https://t.me/lvl99rent" target="_blank" class="btn">TELEGRAM KANALINA KATIL</a>
+        </div>
+
+        <div class="card">
+            <img src="alsat.png" alt="Profil">
+            <h2>DOCH X LVL99 GALLERY</h2>
+            <p>PUBG MOBILE HESAP AL/SAT HİZMETİ</p>
+            <a href="https://t.me/dochgallery" target="_blank" class="btn">TELEGRAM KANALINA KATIL</a>
+        </div>
+
+        <div class="card">
+            <img src="alsat.png"Profil">
+            <h2>WHATSAPP İLETİŞİM</h2>
+            <p>DESTEK VE BİLGİ HATTI</p>
+            <a href="https://whatsapp.com/channel/0029Vb5I82ZGOj9id91JNa1R" target="_blank" class="btn wa-btn">WHATSAPP GRUBUNA KATIL</a>
+        </div>
+    </div>
+</body>
+</html>
